@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StyleNest | Fashion Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1 class="logo">Al | style | lA</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="hero-content">
+            <h2>Find Your Style</h2>
+            <p>Trendy clothes and unique accessories just for you.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </header>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>
+                StyleNest is your one-stop fashion destination. We bring you a curated collection of the latest trends
+                in clothing and accessories, crafted with love and quality.
+            </p>
+        </div>
+    </section>
+
+    <div id="popup">
+        <button>X</button>
+    </div>
+
+    <section id="products" class="section products">
+        <div class="container">
+            <div class="products-upper">
+                <div class="search-box">
+                    <input type="text" id="search">
+                    <label for="search"><i class="fa-solid fa-magnifying-glass"></i></label>
+                </div>
+                <h2>Our Collection</h2>
+                <div class="select-box">
+                    <label for="filter">
+                        Choose filtering type:
+                    </label>
+                    <select id="filter">
+                        <option value="price">Price</option>
+                        <option value="rating">Rating</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="product-list" class="product-grid">
+
+            </div>
+            <div class="as">
+                <a href="" class="show-more">Show More</a>
+                <a href="" class="show-less">Show less</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required />
+                <input type="email" placeholder="Your Email" required />
+                <textarea placeholder="Message" rows="4" style="resize: none;" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 StyleNest. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+</body>
+
+</html>
